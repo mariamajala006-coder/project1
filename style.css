@@ -1,0 +1,160 @@
+body {
+            background-color: #DED1B4; /* Soft Light Grey */
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .{
+          background-color:#F57C00 ;
+        }
+
+        .brand-orange { color: #F57C00; }
+        .brand-bg-orange { background-color: #F57C00; }
+        .brand-green { color: #2E7D32; }
+        .charcoal { color: #212121; }
+
+        .service-box {
+            background: #fff;
+            height: 300px;
+            border-radius: 50px;
+            transition: 0.3s ease;
+        }
+        .service-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+        }
+
+        .market-card {
+            border-radius: 20px;
+            background: #fff;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background-color: #212121;
+            color: #fff;
+            padding: 50px 0;
+        }
+        footer a { color: #fff; text-decoration: none; }
+        footer a:hover { color: #F57C00; }
+
+.nav{
+    background-color:rgb(245, 124, 0) ;
+    height: 60px;
+    
+}
+.intro-image-section h3{
+  color: #F57C00;
+  padding-top: 150px ;
+  padding-bottom: 100px;
+  font-weight: bolder;
+  font-style: italic;
+  font-size: 50px;
+
+}
+.intro-image-section p{
+  color: white;
+  font-size: 30px;
+  line-height: 40px;
+  padding-top: 20px;
+}
+.intro-image-section button{
+  margin-top: 30px;
+  margin-bottom: 150px;
+  background-color: #F57C00;
+  font-weight: bold;
+  border-radius: 10px;
+  padding: 5px;
+  border-width: 1px;
+  border-style: solid;
+  transition: 1s;
+  
+
+}
+.intro-image-section:hover{
+  background-color: beige;
+
+}
+.first-span{
+  color: #F57C00;
+  
+
+}
+.second-span{
+  color: white;
+  font-size: 55px;
+
+
+}
+.intro-mark{
+  background-color: #F57C00;
+  border-radius: 5px;
+}
+ 
+#carouselExampleCaptions img { 
+    object-fit: cover; 
+    width: 100%;
+    height: auto;
+    
+}
+.carousel-caption{
+  color: black;
+  font-weight: bold;
+  padding-bottom: 150px;
+
+}
+.carousel-caption h5{
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: xx-large;
+
+}
+.carousel-item-image1{
+  object-position: bottom;
+
+}
+.intro-image-section{
+  height: 100vh;
+  background-image: url('images/womanglassdown.jpg');
+  background-size: cover;
+  background-position: center;
+  background: linear-gradient(rgba(white 0.5));
+}
+
+.service-box{
+
+  background-color: rgb(245, 124, 0) ;
+  border-radius: 15px;
+  height: 250px; /* make equal height */
+  transition: 0.3s ease;
+  box-shadow: 5px 5px 10px rgb(245, 124, 0);
+}
+.service-box:hover{
+  background-color: white;
+
+}
+
+/* Add space inside the box */
+.service-box p {
+  margin-top: 10px;
+}
+
+/* Optional: add hover effect */
+.service-box:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.shoppper{
+    image: fluid 100px;
+    object-fit: contain;
+
+
+}
+
+
+/* about section */
+.about-section-writeup{
+  
+
+}
+
